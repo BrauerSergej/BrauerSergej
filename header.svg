@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="84" viewBox="0 0 760 84" role="img" aria-labelledby="title desc">
+  <title id="title">Sergej Brauer — Fullstack Developer</title>
+  <desc id="desc">Java, Spring Boot, React, TypeScript</desc>
+  <style>
+    .name { fill: #24292f; }
+    .secondary { fill: #57606a; }
+    .accent { fill: #0969da; }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #f0f6fc; }
+      .secondary { fill: #9da7b3; }
+      .accent { fill: #58a6ff; }
+    }
+  </style>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <rect class="accent" x="16" y="15" width="3" height="54" rx="1.5"/>
+    <text class="name" x="32" y="36" font-size="23" font-weight="600">Sergej Brauer</text>
+    <text class="secondary" x="32" y="58" font-size="14">Fullstack Developer</text>
+    <text class="secondary" x="744" y="47" font-size="14" text-anchor="end">Java · Spring Boot · React · TypeScript</text>
+  </g>
+</svg>
