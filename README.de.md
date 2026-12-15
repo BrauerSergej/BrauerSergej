@@ -1,4 +1,6 @@
-![Sergej Brauer — Fullstack Developer](./header.svg)
+ <h1 align="center">Sergej Brauer</h1>
+<p align="center"><strong>Fullstack Developer | Software Engineering</strong></p>
+<p align="center">Java · Spring Boot · React · TypeScript</p>
 
 <p align="center">
   <a href="./README.md"><img src="./languages/en.svg" alt="EN"></a>
